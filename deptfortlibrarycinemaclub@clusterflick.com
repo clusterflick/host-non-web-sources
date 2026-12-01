@@ -1,20 +1,8 @@
-We’ve got an amazing month of cinema ahead!
+Thank you for all your responses so far on the bonus voting form, looking ahead at what you’d like to see at Deptford Library Cinema Club in 2027. I’ve extended the form to close at 11:45pm on Monday 7th, so if you haven’t voted yet you’ve got another week to share your thoughts! You can find the form here: https://forms.cloud.microsoft/e/UL6bj976et.
 
-Thanks to all who voted on this month’s films! The most popular films ended up being those inspired by the German Expressionist movement, which I think will give a really nice lead up to watching one of the most definitive films of the era – our Films in the Foyer screening of The Cabinet of Dr. Caligari!
+We’ve got some great films coming up in December! The theme is Alternative Christmas – all these films are set over the Christmas period, but aren’t necessarily your standard BBC Christmas Day viewing fare...!
 
-After the success of last year’s very sold out screening of Metropolis with live score, this year the film will be accompanied by a live pianist from The Lucky Dog Picturehouse: https://theluckydogpicturehouse.com/! You can get your tickets for Dr Caligari here: https://lewisham.events.mylibrary.digital/event?id=381149 before they sell out – we always take walk in’s if we have the space, but ticket holders will be given priority. More info on this screening in the schedule below!
-
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-
-
-Before we get to DLCC, there are three fantastic free cinema events happening around Deptford this month I wanted to plug to you all first:
------------------------------------------------------------------
-
-This coming Tuesday (3rd November), friends-of-the-club Meet Me At are holding their very own mini film festival: https://www.entelechyarts.org/meet-me-at-the-movies-film-festival from 10.30am-2.30pm. There’ll be film screenings, zoetrope making and even a foley sound workshop making sounds to silent German Expressionist film! This event is for over 65s.
-
-On Friday 6th November, New Cross and Deptford Free Film Festival are back with their free launch event: https://freefilmfestivals.org/event/festival-launch-and-free-screening/ at The Bear Church! They’ll be screening Little Miss Sunshine, as well giving anyone interested a chance to chat about volunteering for the festival, which will happen again in April!
-
-Again at The Bear Church, on Tuesday 17th November, they’ll be screening The People’s Emergency Briefing: https://www.eventbrite.co.uk/e/film-screening-peoples-emergency-briefing-tickets-2002431949866?aff=oddtdtcreator&keep_tld=true. This a 50-minute film on the threats to British life from ongoing damage to nature and to our climate. The screening will be followed by a panel discussion and facilitated conversation with the audience, giving everyone an opportunity to reflect on the issues raised and explore what we can do in response.
+Just a reminder too that there won’t be our usual discussion group or Meet Me At screening in December as the library is only open 9am – 1pm on both Thursday the 24th and 31st of Dec, due to Christmas opening hours.
 
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
@@ -25,118 +13,76 @@ To read the Deptford Library Cinema Club FAQs, please scroll to the bottom of th
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
 
-Film Schedule for November – The Imagined Worlds of German Expressionism
+Film Schedule for December – Alternative Christmas
 =================================================================
 
 
 The screenings are all free to attend and open to all. There is no need to book a ticket (unless otherwise stated), just turn up!
 -----------------------------------------------------------------
 
-To view the full schedule on Letterboxd, please click here!: https://boxd.it/Ykz2i$9C1d2oT9FaGE9fgI You can return to it on your Letterboxd profile anytime by clicking through to ‘Lists’ then ‘Shared with you’.
+To view the full schedule on Letterboxd, please click here!: https://boxd.it/YRKvQ$6xTJ0PgWVPc8wgHY You can return to it on your Letterboxd profile anytime by clicking through to ‘Lists’ then ‘Shared with you’.
+
+Click here to download this month’s schedule as a PNG image.: https://documents.service.gov.uk/d/XH8IfHJuTAq2ghu6bIkqLQ/6rXhTwh9SXim6db3bpb7mg?key=PP6MZPMnoAkrNKy9EkYmxCwWwbcSh0zAe9Z9YGdIMBI
 
 
-The Lodger: A Story of the London Fog
+Black Christmas
 =================================================================
 
 
-Alfred Hitchcock – 1927 – 1H38M – Cert. PG – Britain
+Bob Clark – 1974 – 1H38M – Cert. 18 – USA
 -----------------------------------------------------------------
 
 
-Thursday 5th November – 6:00pm
+Thursday 3rd December – 6:00pm
 -----------------------------------------------------------------
 
-A mysterious serial killer brutally murders young blond women by stalking them in the night fog of London. One sinister night, a young man who claims his name is Jonathan Drew arrives at the guest house run by the Bunting family and rents a room. Despite a brewing romance with the Bunting’s daughter Daisy, Drew’s behaviour cannot help but rouse suspicion that he may be the murderer.
-Though his third feature, The Lodger is the earliest surviving Hitchcock film that we have access to today. Hitchcock himself later referred to The Lodger as “the first true Hitchcock movie”, and indeed it sets up many recurring themes and motifs  that are now recognized as key elements of Hitchcock’s oeuvre. The Lodger was also the first film Hitchock made in the UK, having spent the beginning of his career learning from key players in the German Expressionist movement, such as  Fritz Lang and F. W. Murnau. According to June Tripp who played Daisy in the film, “fresh from Berlin, Hitch was so imbued with the value of unusual camera angles and lighting effects with which to create and sustain dramatic suspense that often a scene which would not run for more than three minutes on the screen would take a morning to shoot.”.
+As the residents of the Pi Kappa Sigma sorority house prepare for the festive season, a stranger begins to harass them with a series of obscene phone calls.
 
-You can watch the trailer for The Lodger here: https://www.youtube.com/watch?v=dfyhFWoNARk
-You can read more reviews for The Lodger on Letterboxd: https://letterboxd.com/film/the-lodger-a-story-of-the-london-fog/
+Gaining a cult following in the years after its release, Black Christmas is often cited as one of the earliest slasher films, and is even said to have inspired John Carpenter’s classic Halloween (1978), after Bob Clark’s suggestion of what a Black Christmas sequel might be like. Unlike many of the slasher films that would follow Black Christmas, the film has also been praised for it’s depiction of the female experience – allowing it’s female characters a real sense of agency and bodily autonomy, as well as highlighting the casual misogyny often experienced by women in the early dismissal of their concerns for safety.
+
+You can watch the trailer for Black Christmas here: https://www.youtube.com/watch?v=TbzMWFXkOaY
+You can read more reviews for Black Christmas on Letterboxd: https://letterboxd.com/film/black-christmas/
 
 
-Suspiria
+The Apartment
 =================================================================
 
 
-Dario Argento – 1977 – 1H35M – Cert. 18 – Italy
+Billy Wilder – 1960 – 2H05M – Cert. 12 – USA
 -----------------------------------------------------------------
 
 
-Thursday 12th November – 6:00pm
+Thursday 10th December – 6:00pm
 -----------------------------------------------------------------
 
-Aspiring ballerina Suzy Banyon enrols at a prestigious German dance academy, only to uncover the terrifying mysteries kept hidden by its faculty in Dario Argento’s phantasmagoric journey into the occult.
+Jack Lemmon stars as C.C. “Buddy Boy” Baxter,  an insurance clerk who, in hopes of climbing the corporate ladder, allows his superiors to use his Upper West Side apartment to conduct their extramarital affairs. Meanwhile, Baxter develops a crush on the office elevator operator (Shirley MacLaine), not knowing that she is one of the mistresses of his superiors.
 
-Recognised as one the most influential films in the horror genre, and the inspiration for Luca Guadagnino’s 2018 remake of the same name, Suspiria injects the dark world of German Expressionism with a flush of glorious technicolour. From the BFI: https://www.bfi.org.uk/features/suspiria-dario-argento-influences – “Robert Wiene’s German Expressionist oddity, The Cabinet of Dr. Caligari, is a key influence on Argento’s entire career but on Suspiria especially. This pioneering arthouse horror experience is striking for its outrageously mannered approach to its sets and lighting, which are designed specifically to create an unsettling aesthetic and a dramatic impression upon the viewer. The film’s revelling in artificiality provided a template for the Italian auteur to follow and riff on. “For Suspiria I was inspired by everything that German Expressionism means; dreams, provocations, unreality, and psychoanalysis,” Argento commented.”
+Following the success of Some Like it Hot the previous year, director Billy Wilder and Jack Lemmon make a great team yet again for this ten-time Oscar nominated (and five-time Oscar winning) rom-com, both funny and tender in equal measure.
 
-You can watch the trailer for Suspiria here: https://www.youtube.com/watch?v=5Y0EEqtWrJI
-You can read more reviews for Suspiria on Letterboxd: https://letterboxd.com/film/suspiria/
+You can watch the trailer for The Apartment here: https://www.youtube.com/watch?v=OcslkrBMLGc
+You can read more reviews for The Apartment on Letterboxd: https://letterboxd.com/film/the-apartment/
 
 
-Eraserhead
+Tokyo Godfathers
 =================================================================
 
 
-David Lynch – 1977 – 1H29M – Cert. 18 – USA
+Satoshi Kon – 2003 – 1H28M – Cert. 12 – Japan
 -----------------------------------------------------------------
 
 
-Thursday 19th November – 6:00pm
+Thursday 17th December – 6:00pm
 -----------------------------------------------------------------
 
-First-time father Henry Spencer tries to survive his industrial environment, his angry girlfriend, and the unbearable screams of his newly born mutant child.
-Eraserhead was Lynch’s first feature film, with production starting whilst he was still in film school, and taking several years to make. Drawing from the German Expressionist tradition of using shadows, sharp contrasts and warped, hyper-stylised architecture to externalise a character’s psychological state, the film’s plot acts as secondary to its bold and confronting imagery, which is also heavily influenced by surrealism. Given these elements, the film was not considered profitable and was released with little fanfare, and a fair amount of critical confusion (and disgust!). As Lynch’s career grew however, so did the film’s critical reception and it is now considered an absolute cult classic, with particularly the film’s meticulously layered soundtrack being critically praised.
+Middle-aged alcoholic Gin, teenage runaway Miyuki and former drag queen Hana are a trio of homeless people surviving as a makeshift family on the streets of Tokyo. While rummaging through the rubbish bins for food on Christmas Eve, they stumble upon an abandoned new-born baby. With only a handful of clues to the baby’s identity, the three misfits set out on a mission to find the baby’s parents.
 
-You can watch the trailer for Eraserhead here: https://www.youtube.com/watch?v=7WAzFWu2tVw
-You can read more reviews for Eraserhead on Letterboxd: https://letterboxd.com/film/eraserhead/
+Another beautiful film from visionary director Satoshi Kon (of Perfect Blue and Paprika fame), Tokyo Godfathers draws on many archetypes of the traditional Christmas narrative – a new-born baby, three weary travellers and miraculous coincidences – but manages to weave them together in many surprising, funny and thoughtful ways. Says Josh Slater-Williams for the BFI, Tokyo Godfathers is in many ways a quintessential Christmas film – finding the “beauty in people drawn to being together despite all manner of complex histories, heartbreaks and bad luck.”
 
-
-Films in the Foyer – Imagined Worlds Screening
-=================================================================
-
-
-The Cabinet of Dr. Caligari with Live Score
-=================================================================
-
-
-Robert Wiene – 1920 – 1H17M – Cert. U – Germany
------------------------------------------------------------------
-
-
-Thursday 26th November – 6:45pm
------------------------------------------------------------------
-
-Live score from The Lucky Dog Picturehouse: https://theluckydogpicturehouse.com/
-
-In the ultimate celebration of German Expressionism, enter the unique imagined world of The Cabinet of Dr Caligari through the big screen in Deptford Library’s front foyer, accompanied by Tom Temple Marlow from The Lucky Dog Picturehouse on piano.
-
-At a local carnival in a small German town, hypnotist Dr. Caligari presents the somnambulist Cesare, who can purportedly predict the future of curious fairgoers. But at night, the doctor wakes Cesare from his sleep to enact his evil bidding… One of the most iconic masterpieces in cinema history, Robert Wiene’s Das Cabinet des Dr Caligari shook filmgoers worldwide and changed the direction of the art form. Incalculably influential, the film’s nightmarishly jagged sets, sinister atmospheric and psychological emphasis left an immediate impact in its wake (horror, film noir, and gothic cinema would all be shaped directly by it). But this diabolical tale nevertheless stands alone – now more mesmerising than ever in this definitive restoration.
-
-You can watch the trailer for The Cabinet of Dr. Caligari here: https://www.youtube.com/watch?v=gkPdvRontMc
-You can read more reviews for The Cabinet of Dr. Caligari on Letterboxd: https://letterboxd.com/film/the-cabinet-of-dr-caligari-1920/
-You can get your free tickets for this screening here: https://lewisham.events.mylibrary.digital/event?id=381149
-
-
-The Testament of Dr. Mabuse
-=================================================================
-
-
-Fritz Lang – 1933 – 2H04M – Cert. 12 – Germany
------------------------------------------------------------------
-
-
-Friday 27th November – 2:00pm
------------------------------------------------------------------
-
-Locked away in an asylum for a decade and teetering between life and death, the criminal mastermind Doctor Mabuse has scribbled his last will and testament: a manifesto establishing a future empire of crime. When the document’s nefarious writings start leading to terrifying parallels in reality, it’s up to Berlin’s star detective, Inspector Lohmann to connect the most fragmented, maddening clues in a case unlike any other. Lang put slogans and ideas expounded by the Nazis into the mouth of a madman, warning his audience of an imminent menace, which was soon to become a reality. Nazi Minister of Information Joseph Goebbels saw the film as an instruction manual for terrorist action against the government and banned it for “endangering public order and security.” A landmark of mystery and suspense for countless espionage and noir thrillers to come, and made towards the end of the era, Dr Mabuse is often considered a final tribute to the German Expressionist movement.
-
-
-This screening is a collaboration between The Albany’s Meet Me At club for over 60’s. The film is scheduled at an earlier time for greater accessibility, but is open to everyone just like every other screening!
------------------------------------------------------------------
-
-You can watch the trailer for The Testament of Dr. Mabuse here: https://www.youtube.com/watch?v=IEEjeviFMeY
-You can read more reviews for The Testament of Dr. Mabuse on Letterboxd: https://letterboxd.com/film/the-testament-of-dr-mabuse/
+You can watch the trailer for Tokyo Godfathers here: https://www.youtube.com/watch?v=yUEUrK6Xbo4
+You can read more reviews for Tokyo Godfathers on Letterboxd: https://letterboxd.com/film/tokyo-godfathers/
 
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
 
 Deptford Library Cinema Club FAQs:
 =================================================================
